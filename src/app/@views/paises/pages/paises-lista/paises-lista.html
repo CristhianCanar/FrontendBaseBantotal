@@ -1,0 +1,14 @@
+<div class="container mt-5">
+  <h3 class="mb-4">Listado de Países</h3>
+
+  @if (cargando()) {
+    <app-loading-spinner></app-loading-spinner>
+  }
+
+  @if (error()) {
+    <app-error-alert [message]="error()"> </app-error-alert>
+  }
+  @if (!cargando() && !error()) {
+    <app-table [columns]="columnas" [data]="paises"></app-table>
+  }
+</div>
