@@ -1,0 +1,540 @@
+{
+  "info": {
+    "_postman_id": "3c1fc35a-1ba8-4f1a-ac81-aafefc675a9a",
+    "name": "API Capacitaciones Bantotal",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "8413377"
+  },
+  "item": [
+    {
+      "name": "API Express",
+      "item": [
+        {
+          "name": "Obtener Paises",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://apibantotal.vercel.app/api/paises",
+              "protocol": "https",
+              "host": [
+                "apibantotal",
+                "vercel",
+                "app"
+              ],
+              "path": [
+                "api",
+                "paises"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Estados por Pais ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://apibantotal.vercel.app/api/paises/estados/845",
+              "protocol": "https",
+              "host": [
+                "apibantotal",
+                "vercel",
+                "app"
+              ],
+              "path": [
+                "api",
+                "paises",
+                "estados",
+                "845"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Persona por ID",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "https://apibantotal.vercel.app/api/personas/220",
+              "protocol": "https",
+              "host": [
+                "apibantotal",
+                "vercel",
+                "app"
+              ],
+              "path": [
+                "api",
+                "personas",
+                "220"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Obtener Persona por ID",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "https://apibantotal.vercel.app/api/personas/220",
+                  "protocol": "https",
+                  "host": [
+                    "apibantotal",
+                    "vercel",
+                    "app"
+                  ],
+                  "path": [
+                    "api",
+                    "personas",
+                    "220"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "_postman_previewlanguage": null,
+              "header": [
+                {
+                  "key": ":status",
+                  "value": 200
+                },
+                {
+                  "key": "access-control-allow-origin",
+                  "value": "*"
+                },
+                {
+                  "key": "age",
+                  "value": "0"
+                },
+                {
+                  "key": "cache-control",
+                  "value": "public, max-age=0, must-revalidate"
+                },
+                {
+                  "key": "content-type",
+                  "value": "application/json; charset=utf-8"
+                },
+                {
+                  "key": "date",
+                  "value": "Thu, 14 May 2026 19:30:54 GMT"
+                },
+                {
+                  "key": "etag",
+                  "value": "W/\"f2-Ugi0rEdgsHJjhE+/WgwKm8+RUbU\""
+                },
+                {
+                  "key": "server",
+                  "value": "Vercel"
+                },
+                {
+                  "key": "strict-transport-security",
+                  "value": "max-age=63072000; includeSubDomains; preload"
+                },
+                {
+                  "key": "x-powered-by",
+                  "value": "Express"
+                },
+                {
+                  "key": "x-vercel-cache",
+                  "value": "MISS"
+                },
+                {
+                  "key": "x-vercel-id",
+                  "value": "iad1::iad1::8gxdn-1778787052029-4ebce7060f94"
+                },
+                {
+                  "key": "content-length",
+                  "value": "242"
+                }
+              ],
+              "cookie": [],
+              "body": "{\n    \"idPersona\": 220,\n    \"nombreCompleto\": \"JAVIER CARLOS MARTINEZ MATTO\",\n    \"documento\": \"13348800\",\n    \"correo\": \"JMARTINEZ@MAIL.COM\",\n    \"telefono\": \"099876541\",\n    \"nacionalidad\": \"URUGUAY\",\n    \"ingresos\": 100000,\n    \"fechaNacimiento\": \"1980-01-20\",\n    \"direccion\": \"CISPLATINA  \"\n}"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "API Banking",
+      "item": [
+        {
+          "name": "Auth",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "postman-token",
+                "value": "6b958b92-122d-189b-a0b5-7a4a0569b79d",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\t\"Btinreq\": {\r\n\t\t\"Device\": \"AV\",\r\n\t\t\"Usuario\": \"INSTALADOR\",\r\n\t\t\"Requerimiento\": \"\",\r\n\t\t\"Canal\": \"BTDIGITAL\",\r\n\t\t\"Token\": \"fa2c02c95a4A8B5C60A82434\"\r\n\t},\r\n\t\"UserId\": \"INSTALADOR\",\r\n    \"UserPassword\": \"Bantotal2015\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://btd-bantotal.eastus2.cloudapp.azure.com:4462/btdeveloper/servlet/com.dlya.bantotal.odwsbt_Authenticate_v1?Execute",
+              "protocol": "http",
+              "host": [
+                "btd-bantotal",
+                "eastus2",
+                "cloudapp",
+                "azure",
+                "com"
+              ],
+              "port": "4462",
+              "path": [
+                "btdeveloper",
+                "servlet",
+                "com.dlya.bantotal.odwsbt_Authenticate_v1"
+              ],
+              "query": [
+                {
+                  "key": "Execute",
+                  "value": null
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener paises",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\t\"Btinreq\": {\r\n\t\t\"Device\": \"AV\",\r\n\t\t\"Usuario\": \"INSTALADOR\",\r\n\t\t\"Requerimiento\": \"\",\r\n\t\t\"Canal\": \"BTDIGITAL\",\r\n\t\t\"Token\": \"86254c6af4CD285A89A23FBE\"\r\n\t}\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://btd-bantotal.eastus2.cloudapp.azure.com:4462/btdeveloper/servlet/com.dlya.bantotal.odwsbt_BTConfiguracionBantotal?ObtenerPaises=",
+              "protocol": "http",
+              "host": [
+                "btd-bantotal",
+                "eastus2",
+                "cloudapp",
+                "azure",
+                "com"
+              ],
+              "port": "4462",
+              "path": [
+                "btdeveloper",
+                "servlet",
+                "com.dlya.bantotal.odwsbt_BTConfiguracionBantotal"
+              ],
+              "query": [
+                {
+                  "key": "ObtenerPaises",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Estados por ID Pais",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\t\"Btinreq\": {\r\n\t\t\"Device\": \"AV\",\r\n\t\t\"Usuario\": \"INSTALADOR\",\r\n\t\t\"Requerimiento\": \"\",\r\n\t\t\"Canal\": \"BTDIGITAL\",\r\n\t\t\"Token\": \"9b2e1b43fbCD285A89A23FBE\"\r\n\t},\r\n    \"pais\": 845\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://btd-bantotal.eastus2.cloudapp.azure.com:4462/btdeveloper/servlet/com.dlya.bantotal.odwsbt_BTConfiguracionBantotal?ObtenerEstadosProvinciasDepartamentos=",
+              "protocol": "http",
+              "host": [
+                "btd-bantotal",
+                "eastus2",
+                "cloudapp",
+                "azure",
+                "com"
+              ],
+              "port": "4462",
+              "path": [
+                "btdeveloper",
+                "servlet",
+                "com.dlya.bantotal.odwsbt_BTConfiguracionBantotal"
+              ],
+              "query": [
+                {
+                  "key": "ObtenerEstadosProvinciasDepartamentos",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Persona por ID",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\t\"Btinreq\": {\r\n\t\t\"Device\": \"AV\",\r\n\t\t\"Usuario\": \"INSTALADOR\",\r\n\t\t\"Requerimiento\": \"\",\r\n\t\t\"Canal\": \"BTDIGITAL\",\r\n\t\t\"Token\": \"86254c6af4CD285A89A23FBE\"\r\n\t},\r\n    \"clienteUId\": 181\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://btd-bantotal.eastus2.cloudapp.azure.com:4462/btdeveloper/servlet/com.dlya.bantotal.odwsbt_BTClientes_v1?Obtener=",
+              "protocol": "http",
+              "host": [
+                "btd-bantotal",
+                "eastus2",
+                "cloudapp",
+                "azure",
+                "com"
+              ],
+              "port": "4462",
+              "path": [
+                "btdeveloper",
+                "servlet",
+                "com.dlya.bantotal.odwsbt_BTClientes_v1"
+              ],
+              "query": [
+                {
+                  "key": "Obtener",
+                  "value": ""
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "API Serv Capacitaciones",
+      "item": [
+        {
+          "name": "Auth Serv Cap",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "postman-token",
+                "value": "6b958b92-122d-189b-a0b5-7a4a0569b79d",
+                "type": "text"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n\t\"Btinreq\": {\r\n\t\t\"Device\": \"AV\",\r\n\t\t\"Usuario\": \"INSTALADOR\",\r\n\t\t\"Requerimiento\": \"\",\r\n\t\t\"Canal\": \"BTDIGITAL\",\r\n\t\t\"Token\": \"fa2c02c95a4A8B5C60A82434\"\r\n\t},\r\n\t\"UserId\": \"INSTALADOR\",\r\n    \"UserPassword\": \"Bantotal2015\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://btd-bantotal.eastus2.cloudapp.azure.com:4462/btdeveloper/servlet/com.dlya.bantotal.odwsbt_Authenticate_v1?Execute",
+              "protocol": "http",
+              "host": [
+                "btd-bantotal",
+                "eastus2",
+                "cloudapp",
+                "azure",
+                "com"
+              ],
+              "port": "4462",
+              "path": [
+                "btdeveloper",
+                "servlet",
+                "com.dlya.bantotal.odwsbt_Authenticate_v1"
+              ],
+              "query": [
+                {
+                  "key": "Execute",
+                  "value": null
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener paises Serv Cap",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Btinreq\": {\r\n        \"Canal\": \"CANALCC\",\r\n        \"Device\": \"1\",\r\n        \"Requerimiento\": \"\",\r\n        \"Token\": \"53E8CCFCBD441639BF53279F\",\r\n        \"Usuario\": \"INSTALADOR\"\r\n    }\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://20.228.255.44:6004/capacitacion/servlet/com.dlya.bantotal.ardwsbt_BTConfiguracionBantotal_v1?ObtenerPaises",
+              "protocol": "http",
+              "host": [
+                "20",
+                "228",
+                "255",
+                "44"
+              ],
+              "port": "6004",
+              "path": [
+                "capacitacion",
+                "servlet",
+                "com.dlya.bantotal.ardwsbt_BTConfiguracionBantotal_v1"
+              ],
+              "query": [
+                {
+                  "key": "ObtenerPaises",
+                  "value": null
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Estados por ID Pais Serv Cap",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Btinreq\": {\r\n        \"Canal\": \"CANALCC\",\r\n        \"Device\": \"1\",\r\n        \"Requerimiento\": \"\",\r\n        \"Token\": \"53E8CCFCBD441639BF53279F\",\r\n        \"Usuario\": \"INSTALADOR\"\r\n    },\r\n    \"pais\": 845\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://20.228.255.44:6004/capacitacion/servlet/com.dlya.bantotal.ardwsbt_BTConfiguracionBantotal_v1?ObtenerEstadosProvinciasDepartamentos",
+              "protocol": "http",
+              "host": [
+                "20",
+                "228",
+                "255",
+                "44"
+              ],
+              "port": "6004",
+              "path": [
+                "capacitacion",
+                "servlet",
+                "com.dlya.bantotal.ardwsbt_BTConfiguracionBantotal_v1"
+              ],
+              "query": [
+                {
+                  "key": "ObtenerEstadosProvinciasDepartamentos",
+                  "value": null
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Cliente por ID Serv Cap",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Btinreq\": {\r\n        \"Canal\": \"CANALCC\",\r\n        \"Device\": \"1\",\r\n        \"Requerimiento\": \"\",\r\n        \"Token\": \"53E8CCFCBD441639BF53279F\",\r\n        \"Usuario\": \"INSTALADOR\"\r\n    },\r\n    \"clienteUId\": 181\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://20.228.255.44:6004/capacitacion/servlet/com.dlya.bantotal.ardwsbt_BTClientes_v1?Obtener",
+              "protocol": "http",
+              "host": [
+                "20",
+                "228",
+                "255",
+                "44"
+              ],
+              "port": "6004",
+              "path": [
+                "capacitacion",
+                "servlet",
+                "com.dlya.bantotal.ardwsbt_BTClientes_v1"
+              ],
+              "query": [
+                {
+                  "key": "Obtener",
+                  "value": null
+                }
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Obtener Persona por ID Serv Cap",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"Btinreq\": {\r\n        \"Canal\": \"CANALCC\",\r\n        \"Device\": \"1\",\r\n        \"Requerimiento\": \"\",\r\n        \"Token\": \"53E8CCFCBD441639BF53279F\",\r\n        \"Usuario\": \"INSTALADOR\"\r\n    },\r\n    \"personaUId\": 220\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://20.228.255.44:6004/capacitacion/servlet/com.dlya.bantotal.ardwsbt_BTPersonas_v1?Obtener",
+              "protocol": "http",
+              "host": [
+                "20",
+                "228",
+                "255",
+                "44"
+              ],
+              "port": "6004",
+              "path": [
+                "capacitacion",
+                "servlet",
+                "com.dlya.bantotal.ardwsbt_BTPersonas_v1"
+              ],
+              "query": [
+                {
+                  "key": "Obtener",
+                  "value": null
+                }
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ]
+}
